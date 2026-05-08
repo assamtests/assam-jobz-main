@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "766605352933",
+    "project_id": "assamjobz-app",
+    "storage_bucket": "assamjobz-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766605352933:android:edb3a4f552e6b66df6d90c",
+        "android_client_info": {
+          "package_name": "com.mitsuo.assamjobz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOhtqTct0wHZGuhTkWEI_Xmn7qh2M4OXM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
